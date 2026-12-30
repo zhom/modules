@@ -1,0 +1,18 @@
+name: banderole
+description: >-
+  Makes one executable of the app, with Node.js in it, for Linux, macOS and
+  Windows
+repo: zhom/banderole-integrations#main/packages/nuxt
+npm: nuxt-banderole
+icon: ''
+github: https://github.com/zhom/banderole-integrations
+website: https://github.com/zhom/banderole-integrations
+learn_more: ''
+category: Deployment
+type: 3rd-party
+maintainers:
+  - name: zhom
+    github: zhom
+compatibility:
+  nuxt: '>=3.0.0'
+  requires: {}
